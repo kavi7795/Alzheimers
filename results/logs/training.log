@@ -1,0 +1,230 @@
+2026-05-09 12:05:47,388 [INFO] src.utils: 
+============================================================
+  0. Environment Check
+============================================================
+2026-05-09 12:05:47,389 [INFO] src.utils: 
+============================================================
+  1. Loading DataLoaders
+============================================================
+2026-05-09 12:05:47,532 [INFO] src.dataset: Loaded 33984 images from C:\Users\Kavi\Desktop\kaviarasan\data\raw
+2026-05-09 12:05:47,571 [INFO] src.dataset: train: 23788 samples
+2026-05-09 12:05:47,571 [INFO] src.dataset: val: 5098 samples
+2026-05-09 12:05:47,571 [INFO] src.dataset: test: 5098 samples
+2026-05-09 12:05:47,581 [INFO] src.dataset: train distribution: {'NonDemented': 6720, 'ModerateDemented': 4524, 'VeryMildDemented': 6272, 'MildDemented': 6272}
+2026-05-09 12:05:47,582 [INFO] src.dataset: val distribution: {'MildDemented': 1344, 'NonDemented': 1440, 'ModerateDemented': 970, 'VeryMildDemented': 1344}
+2026-05-09 12:05:47,583 [INFO] src.dataset: test distribution: {'NonDemented': 1440, 'MildDemented': 1344, 'VeryMildDemented': 1344, 'ModerateDemented': 970}
+2026-05-09 12:05:47,585 [INFO] src.utils: 
+============================================================
+  2. Training Custom CNN
+============================================================
+2026-05-09 12:05:47,607 [INFO] src.train: 
+============================================================
+2026-05-09 12:05:47,607 [INFO] src.train: Training custom_cnn on cpu
+2026-05-09 12:05:47,607 [INFO] src.train: ============================================================
+2026-05-09 12:06:17,571 [INFO] src.utils: 
+============================================================
+  0. Environment Check
+============================================================
+2026-05-09 12:06:17,571 [INFO] src.utils: 
+============================================================
+  1. Loading DataLoaders
+============================================================
+2026-05-09 12:06:17,925 [INFO] src.dataset: Loaded 33984 images from C:\Users\Kavi\Desktop\kaviarasan\data\raw
+2026-05-09 12:06:17,986 [INFO] src.dataset: train: 23788 samples
+2026-05-09 12:06:17,986 [INFO] src.dataset: val: 5098 samples
+2026-05-09 12:06:17,986 [INFO] src.dataset: test: 5098 samples
+2026-05-09 12:06:18,007 [INFO] src.dataset: train distribution: {'NonDemented': 6720, 'ModerateDemented': 4524, 'VeryMildDemented': 6272, 'MildDemented': 6272}
+2026-05-09 12:06:18,009 [INFO] src.dataset: val distribution: {'MildDemented': 1344, 'NonDemented': 1440, 'ModerateDemented': 970, 'VeryMildDemented': 1344}
+2026-05-09 12:06:18,010 [INFO] src.dataset: test distribution: {'NonDemented': 1440, 'MildDemented': 1344, 'VeryMildDemented': 1344, 'ModerateDemented': 970}
+2026-05-09 12:06:18,013 [INFO] src.utils: 
+============================================================
+  2. Training Custom CNN
+============================================================
+2026-05-09 12:06:18,041 [INFO] src.train: 
+============================================================
+2026-05-09 12:06:18,041 [INFO] src.train: Training custom_cnn on cpu
+2026-05-09 12:06:18,041 [INFO] src.train: ============================================================
+2026-05-09 12:09:13,227 [INFO] src.utils: 
+============================================================
+  0. Environment Check
+============================================================
+2026-05-09 12:09:13,229 [INFO] src.utils: 
+============================================================
+  1. Loading DataLoaders
+============================================================
+2026-05-09 12:09:13,985 [INFO] src.dataset: Loaded 33984 images from C:\Users\Kavi\Desktop\kaviarasan\data\raw
+2026-05-09 12:09:14,034 [INFO] src.dataset: train: 1400 samples
+2026-05-09 12:09:14,034 [INFO] src.dataset: val: 300 samples
+2026-05-09 12:09:14,039 [INFO] src.dataset: test: 300 samples
+2026-05-09 12:09:14,048 [INFO] src.utils: 
+============================================================
+  2. Training Custom CNN
+============================================================
+2026-05-09 12:09:14,074 [INFO] src.train: 
+============================================================
+2026-05-09 12:09:14,074 [INFO] src.train: Training custom_cnn on cpu
+2026-05-09 12:09:14,075 [INFO] src.train: ============================================================
+2026-05-09 12:13:28,492 [INFO] src.train: Epoch [1/3] Train Loss: 1.3895 | Train Acc: 24.93% | Val Loss: 1.3853 | Val Acc: 19.00% | LR: 7.50e-05 | Time: 254.4s
+2026-05-09 12:17:41,799 [INFO] src.train: Epoch [2/3] Train Loss: 1.3877 | Train Acc: 23.98% | Val Loss: 1.3852 | Val Acc: 19.00% | LR: 2.51e-05 | Time: 253.1s
+2026-05-09 12:21:33,337 [INFO] src.train: Epoch [3/3] Train Loss: 1.3719 | Train Acc: 26.96% | Val Loss: 1.3846 | Val Acc: 19.00% | LR: 1.00e-07 | Time: 231.5s
+2026-05-09 12:21:34,281 [INFO] src.train: 
+Training complete. Best Val Accuracy: 19.00%
+2026-05-09 12:21:34,281 [INFO] src.train: Best model saved to: C:\Users\Kavi\Desktop\kaviarasan\results\saved_models\custom_cnn_best.pth
+2026-05-09 12:21:34,286 [INFO] src.utils: 
+============================================================
+  3. Evaluating Custom CNN on Test Set
+============================================================
+2026-05-09 12:21:52,597 [INFO] src.evaluate: 
+============================================================
+2026-05-09 12:21:52,597 [INFO] src.evaluate: Evaluation Results: Custom_CNN
+2026-05-09 12:21:52,602 [INFO] src.evaluate: ============================================================
+2026-05-09 12:21:52,602 [INFO] src.evaluate: Accuracy:      0.1900 (19.00%)
+2026-05-09 12:21:52,602 [INFO] src.evaluate: F1 (weighted): 0.0607
+2026-05-09 12:21:52,603 [INFO] src.evaluate: F1 (macro):    0.0798
+2026-05-09 12:21:52,603 [INFO] src.evaluate: Precision:     0.0361
+2026-05-09 12:21:52,603 [INFO] src.evaluate: Recall:        0.1900
+2026-05-09 12:21:52,603 [INFO] src.evaluate: AUC-ROC:       0.5621
+2026-05-09 12:21:52,603 [INFO] src.evaluate: Cohen's Kappa: 0.0000
+2026-05-09 12:21:52,603 [INFO] src.evaluate: MCC:           0.0000
+2026-05-09 12:21:52,603 [INFO] src.evaluate: 
+Per-Class Sensitivity & Specificity:
+2026-05-09 12:21:52,603 [INFO] src.evaluate:   NonDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:21:52,604 [INFO] src.evaluate:   VeryMildDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:21:52,604 [INFO] src.evaluate:   MildDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:21:52,604 [INFO] src.evaluate:   ModerateDemented: Sens=1.0000, Spec=0.0000
+2026-05-09 12:21:53,483 [INFO] src.utils: 
+============================================================
+  4. Training ResNet-50 (Transfer Learning)
+============================================================
+2026-05-09 12:21:53,931 [INFO] src.train: 
+============================================================
+2026-05-09 12:21:53,932 [INFO] src.train: Training resnet50 on cpu
+2026-05-09 12:21:53,932 [INFO] src.train: ============================================================
+2026-05-09 12:26:50,617 [INFO] src.train: Epoch [1/3] Train Loss: 1.3376 | Train Acc: 34.16% | Val Loss: 1.3120 | Val Acc: 31.67% | LR: 7.50e-05 | Time: 296.7s
+2026-05-09 12:27:49,506 [INFO] src.utils: 
+============================================================
+  0. Environment Check
+============================================================
+2026-05-09 12:27:49,508 [INFO] src.utils: 
+============================================================
+  1. Loading DataLoaders
+============================================================
+2026-05-09 12:27:50,085 [INFO] src.dataset: Loaded 33984 images from C:\Users\Kavi\Desktop\kaviarasan\data\raw
+2026-05-09 12:27:50,147 [INFO] src.dataset: train: 1400 samples
+2026-05-09 12:27:50,147 [INFO] src.dataset: val: 300 samples
+2026-05-09 12:27:50,147 [INFO] src.dataset: test: 300 samples
+2026-05-09 12:27:50,154 [INFO] src.utils: 
+============================================================
+  2. Training Custom CNN
+============================================================
+2026-05-09 12:27:50,194 [INFO] src.train: 
+============================================================
+2026-05-09 12:27:50,194 [INFO] src.train: Training custom_cnn on cpu
+2026-05-09 12:27:50,194 [INFO] src.train: ============================================================
+2026-05-09 12:34:11,873 [INFO] src.train: Epoch [2/3] Train Loss: 1.1638 | Train Acc: 46.95% | Val Loss: 1.1411 | Val Acc: 45.67% | LR: 2.51e-05 | Time: 440.9s
+2026-05-09 12:34:17,074 [INFO] src.train: Epoch [1/3] Train Loss: 1.3895 | Train Acc: 24.93% | Val Loss: 1.3853 | Val Acc: 19.00% | LR: 7.50e-05 | Time: 386.9s
+2026-05-09 12:40:38,325 [INFO] src.train: Epoch [2/3] Train Loss: 1.3877 | Train Acc: 23.98% | Val Loss: 1.3852 | Val Acc: 19.00% | LR: 2.51e-05 | Time: 381.1s
+2026-05-09 12:42:12,505 [INFO] src.train: Epoch [3/3] Train Loss: 1.0437 | Train Acc: 51.31% | Val Loss: 1.0759 | Val Acc: 48.00% | LR: 1.00e-07 | Time: 480.0s
+2026-05-09 12:42:14,514 [INFO] src.train: 
+Training complete. Best Val Accuracy: 48.00%
+2026-05-09 12:42:14,514 [INFO] src.train: Best model saved to: C:\Users\Kavi\Desktop\kaviarasan\results\saved_models\resnet50_best.pth
+2026-05-09 12:42:14,529 [INFO] src.utils: 
+============================================================
+  5. Evaluating ResNet-50 on Test Set
+============================================================
+2026-05-09 12:43:01,779 [INFO] src.evaluate: 
+============================================================
+2026-05-09 12:43:01,780 [INFO] src.evaluate: Evaluation Results: ResNet50
+2026-05-09 12:43:01,780 [INFO] src.evaluate: ============================================================
+2026-05-09 12:43:01,780 [INFO] src.evaluate: Accuracy:      0.4967 (49.67%)
+2026-05-09 12:43:01,780 [INFO] src.evaluate: F1 (weighted): 0.4729
+2026-05-09 12:43:01,781 [INFO] src.evaluate: F1 (macro):    0.4827
+2026-05-09 12:43:01,781 [INFO] src.evaluate: Precision:     0.5133
+2026-05-09 12:43:01,781 [INFO] src.evaluate: Recall:        0.4967
+2026-05-09 12:43:01,781 [INFO] src.evaluate: AUC-ROC:       0.7971
+2026-05-09 12:43:01,781 [INFO] src.evaluate: Cohen's Kappa: 0.3385
+2026-05-09 12:43:01,781 [INFO] src.evaluate: MCC:           0.3535
+2026-05-09 12:43:01,782 [INFO] src.evaluate: 
+Per-Class Sensitivity & Specificity:
+2026-05-09 12:43:01,782 [INFO] src.evaluate:   NonDemented: Sens=0.4824, Spec=0.9163
+2026-05-09 12:43:01,782 [INFO] src.evaluate:   VeryMildDemented: Sens=0.2152, Spec=0.9050
+2026-05-09 12:43:01,782 [INFO] src.evaluate:   MildDemented: Sens=0.4557, Spec=0.7647
+2026-05-09 12:43:01,782 [INFO] src.evaluate:   ModerateDemented: Sens=0.9649, Spec=0.7531
+2026-05-09 12:43:03,589 [INFO] src.utils: 
+============================================================
+  6. Model Comparison
+============================================================
+2026-05-09 12:43:07,771 [INFO] src.utils: 
+============================================================
+  TRAINING COMPLETE — FINAL SUMMARY
+============================================================
+2026-05-09 12:45:24,419 [INFO] src.train: Epoch [3/3] Train Loss: 1.3719 | Train Acc: 26.96% | Val Loss: 1.3846 | Val Acc: 19.00% | LR: 1.00e-07 | Time: 286.1s
+2026-05-09 12:45:25,275 [INFO] src.train: 
+Training complete. Best Val Accuracy: 19.00%
+2026-05-09 12:45:25,275 [INFO] src.train: Best model saved to: C:\Users\Kavi\Desktop\kaviarasan\results\saved_models\custom_cnn_best.pth
+2026-05-09 12:45:25,281 [INFO] src.utils: 
+============================================================
+  3. Evaluating Custom CNN on Test Set
+============================================================
+2026-05-09 12:45:40,906 [INFO] src.evaluate: 
+============================================================
+2026-05-09 12:45:40,906 [INFO] src.evaluate: Evaluation Results: Custom_CNN
+2026-05-09 12:45:40,906 [INFO] src.evaluate: ============================================================
+2026-05-09 12:45:40,906 [INFO] src.evaluate: Accuracy:      0.1900 (19.00%)
+2026-05-09 12:45:40,906 [INFO] src.evaluate: F1 (weighted): 0.0607
+2026-05-09 12:45:40,906 [INFO] src.evaluate: F1 (macro):    0.0798
+2026-05-09 12:45:40,906 [INFO] src.evaluate: Precision:     0.0361
+2026-05-09 12:45:40,906 [INFO] src.evaluate: Recall:        0.1900
+2026-05-09 12:45:40,906 [INFO] src.evaluate: AUC-ROC:       0.5621
+2026-05-09 12:45:40,911 [INFO] src.evaluate: Cohen's Kappa: 0.0000
+2026-05-09 12:45:40,911 [INFO] src.evaluate: MCC:           0.0000
+2026-05-09 12:45:40,911 [INFO] src.evaluate: 
+Per-Class Sensitivity & Specificity:
+2026-05-09 12:45:40,911 [INFO] src.evaluate:   NonDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:45:40,911 [INFO] src.evaluate:   VeryMildDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:45:40,911 [INFO] src.evaluate:   MildDemented: Sens=0.0000, Spec=1.0000
+2026-05-09 12:45:40,911 [INFO] src.evaluate:   ModerateDemented: Sens=1.0000, Spec=0.0000
+2026-05-09 12:45:41,767 [INFO] src.utils: 
+============================================================
+  4. Training ResNet-50 (Transfer Learning)
+============================================================
+2026-05-09 12:45:42,229 [INFO] src.train: 
+============================================================
+2026-05-09 12:45:42,229 [INFO] src.train: Training resnet50 on cpu
+2026-05-09 12:45:42,229 [INFO] src.train: ============================================================
+2026-05-09 12:50:13,697 [INFO] src.train: Epoch [1/3] Train Loss: 1.3376 | Train Acc: 34.16% | Val Loss: 1.3120 | Val Acc: 31.67% | LR: 7.50e-05 | Time: 271.5s
+2026-05-09 12:54:34,150 [INFO] src.train: Epoch [2/3] Train Loss: 1.1638 | Train Acc: 46.95% | Val Loss: 1.1411 | Val Acc: 45.67% | LR: 2.51e-05 | Time: 260.1s
+2026-05-09 12:58:50,977 [INFO] src.train: Epoch [3/3] Train Loss: 1.0437 | Train Acc: 51.31% | Val Loss: 1.0759 | Val Acc: 48.00% | LR: 1.00e-07 | Time: 256.5s
+2026-05-09 12:58:51,781 [INFO] src.train: 
+Training complete. Best Val Accuracy: 48.00%
+2026-05-09 12:58:51,782 [INFO] src.train: Best model saved to: C:\Users\Kavi\Desktop\kaviarasan\results\saved_models\resnet50_best.pth
+2026-05-09 12:58:51,782 [INFO] src.utils: 
+============================================================
+  5. Evaluating ResNet-50 on Test Set
+============================================================
+2026-05-09 12:59:18,161 [INFO] src.evaluate: 
+============================================================
+2026-05-09 12:59:18,161 [INFO] src.evaluate: Evaluation Results: ResNet50
+2026-05-09 12:59:18,161 [INFO] src.evaluate: ============================================================
+2026-05-09 12:59:18,161 [INFO] src.evaluate: Accuracy:      0.4967 (49.67%)
+2026-05-09 12:59:18,161 [INFO] src.evaluate: F1 (weighted): 0.4729
+2026-05-09 12:59:18,161 [INFO] src.evaluate: F1 (macro):    0.4827
+2026-05-09 12:59:18,161 [INFO] src.evaluate: Precision:     0.5133
+2026-05-09 12:59:18,161 [INFO] src.evaluate: Recall:        0.4967
+2026-05-09 12:59:18,161 [INFO] src.evaluate: AUC-ROC:       0.7971
+2026-05-09 12:59:18,161 [INFO] src.evaluate: Cohen's Kappa: 0.3385
+2026-05-09 12:59:18,161 [INFO] src.evaluate: MCC:           0.3535
+2026-05-09 12:59:18,161 [INFO] src.evaluate: 
+Per-Class Sensitivity & Specificity:
+2026-05-09 12:59:18,161 [INFO] src.evaluate:   NonDemented: Sens=0.4824, Spec=0.9163
+2026-05-09 12:59:18,161 [INFO] src.evaluate:   VeryMildDemented: Sens=0.2152, Spec=0.9050
+2026-05-09 12:59:18,161 [INFO] src.evaluate:   MildDemented: Sens=0.4557, Spec=0.7647
+2026-05-09 12:59:18,161 [INFO] src.evaluate:   ModerateDemented: Sens=0.9649, Spec=0.7531
+2026-05-09 12:59:19,427 [INFO] src.utils: 
+============================================================
+  6. Model Comparison
+============================================================
+2026-05-09 12:59:20,175 [INFO] src.utils: 
+============================================================
+  TRAINING COMPLETE — FINAL SUMMARY
+============================================================

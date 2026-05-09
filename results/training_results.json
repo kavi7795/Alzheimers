@@ -1,0 +1,16 @@
+{
+  "custom_cnn": {
+    "accuracy": 0.19,
+    "f1_macro": 0.07983193277310924,
+    "auc_roc_macro": 0.5621467075472696,
+    "cohen_kappa": 0.0,
+    "train_time_min": 17.584809641043346
+  },
+  "resnet50": {
+    "accuracy": 0.49666666666666665,
+    "f1_macro": 0.4826788358286409,
+    "auc_roc_macro": 0.7970527465025233,
+    "cohen_kappa": 0.33845434896898186,
+    "train_time_min": 13.159309065341949
+  }
+}

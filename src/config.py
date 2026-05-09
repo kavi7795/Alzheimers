@@ -60,7 +60,7 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # General training settings
 BATCH_SIZE = 32
-NUM_EPOCHS = 50
+NUM_EPOCHS = 3             # Set to 50 for GPU; 3 for CPU test runs
 LEARNING_RATE = 1e-4
 WEIGHT_DECAY = 1e-5
 MOMENTUM = 0.9
